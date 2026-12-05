@@ -1,7 +1,9 @@
 # light & matter - Wavelength Converter
 
 Android app for converting between different units of electromagnetic radiation and finding related spectroscopic information.
+
 <img width="200" height="922" alt="image" alight="right" src="https://github.com/user-attachments/assets/7af3ee27-5fdc-4f2d-885a-8fd4ca2faef8" />
+
 ## Features
 
 ### Multi-Unit Input
